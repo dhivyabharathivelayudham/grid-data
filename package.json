@@ -6,7 +6,7 @@
   "main": "src/index.js",
   "dependencies": {
     "faker": "4.1.0",
-    "immutable": "3.8.2",
+    "immutable": "4.3.8",
     "react": "16.7.0-alpha.0 - next",
     "react-bootstrap": "0.32.4",
     "react-data-grid": "5.0.1",
